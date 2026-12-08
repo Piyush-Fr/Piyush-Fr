@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="60" viewBox="0 0 700 60">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="200%" y2="0%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#36BCF7"/>
+      <stop offset="25%" stop-color="#8A2BE2"/>
+      <stop offset="50%" stop-color="#FF6B6B"/>
+      <stop offset="75%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#36BCF7"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-0.5 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:28px;font-weight:700;fill:url(#g);text-anchor:middle;dominant-baseline:middle}</style>
+  <clipPath id="c0"><rect x="0" y="0" height="60" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.080;0.150;0.195;1" values="0;700;700;0;0" calcMode="linear"/></rect></clipPath>
+  <text x="50%" y="50%" clip-path="url(#c0)">Hi, I'm Piyush</text>
+  <clipPath id="c1"><rect x="0" y="0" height="60" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.200;0.280;0.350;0.395;1" values="0;0;700;700;0;0" calcMode="linear"/></rect></clipPath>
+  <text x="50%" y="50%" clip-path="url(#c1)">AI &amp; Data Science @ GGSIPU</text>
+  <clipPath id="c2"><rect x="0" y="0" height="60" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.400;0.480;0.550;0.595;1" values="0;0;700;700;0;0" calcMode="linear"/></rect></clipPath>
+  <text x="50%" y="50%" clip-path="url(#c2)">Designing interfaces people love to use</text>
+  <clipPath id="c3"><rect x="0" y="0" height="60" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.600;0.680;0.750;0.795;1" values="0;0;700;700;0;0" calcMode="linear"/></rect></clipPath>
+  <text x="50%" y="50%" clip-path="url(#c3)">Building ML-powered web apps</text>
+  <clipPath id="c4"><rect x="0" y="0" height="60" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.800;0.880;0.950;0.995;1" values="0;0;700;700;0;0" calcMode="linear"/></rect></clipPath>
+  <text x="50%" y="50%" clip-path="url(#c4)">Python × Next.js × Flutter</text>
+</svg>
