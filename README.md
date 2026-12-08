@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://github.com/Piyush-Fr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Piyush;AI+%26+Data+Science+%40+GGSIPU;Building+ML-powered+web+apps;Python+%C3%97+Next.js+%C3%97+Flutter" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Piyush;AI+%26+Data+Science+%40+GGSIPU;Designing+interfaces+people+love+to+use;Building+ML-powered+web+apps;Python+%C3%97+Next.js+%C3%97+Flutter" alt="Typing intro"/>
 </a>
 
 <p>
@@ -18,6 +18,7 @@
   <tr>
     <td align="center" width="600">
       🎓 Final-year <b>B.Tech in Artificial Intelligence &amp; Data Science</b> · GGSIPU, Delhi<br/><br/>
+      🎨 I design <b>intuitive, pixel-perfect UI/UX</b> — interfaces that feel effortless<br/><br/>
       ⚡ I build <b>full-stack web apps with machine-learning features</b><br/>
       <i>Python models behind clean, fast Next.js interfaces</i><br/><br/>
       💼 Web Designer Intern at <b>Aignosis</b> · Sep 2026 – present
