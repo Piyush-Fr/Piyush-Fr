@@ -10,7 +10,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/B.Tech-AI%20%26%20Data%20Science-36BCF7?style=for-the-badge&logo=bookstack&logoColor=white" alt="B.Tech AI&DS"/>
-  <img src="https://img.shields.io/badge/Intern-Aignosis-8A2BE2?style=for-the-badge&logo=briefcase&logoColor=white" alt="Intern at Aignosis"/>
+  <img src="https://img.shields.io/badge/Working At-Aignosis-8A2BE2?style=for-the-badge&logo=briefcase&logoColor=white" alt="Intern at Aignosis"/>
   <img src="https://img.shields.io/badge/Based%20in-Delhi%2C%20India-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Delhi, India"/>
 </p>
 
