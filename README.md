@@ -3,7 +3,14 @@
 </div>
 
 <div align="center">
-  <img src="github-header-banner.png" width="75%" alt="GitHub Header Banner"/>
+
+## Hi, I'm Piyush 👋
+
+Final-year **B.Tech in Artificial Intelligence & Data Science** student (GGSIPU, Delhi).<br/>
+I build **full-stack web apps with machine-learning features** — Python models behind clean, fast Next.js interfaces.
+
+💼 Web Designer Intern at **Aignosis** (Sep 2026 – present)
+
 </div>
 
 <p align="center">
