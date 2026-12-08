@@ -1,77 +1,19 @@
-<div align="center">
-  <img src="banner.gif" width="75%" alt="Header Banner"/>
-</div>
+## Hi, I'm Piyush 👋
 
-<div align="center">
-  <img src="github-header-banner.png" width="75%" alt="GitHub Header Banner"/>
-</div>
+Final-year **B.Tech in Artificial Intelligence & Data Science** student (GGSIPU, Delhi).
+I build **full-stack web apps with machine-learning features** — Python models behind clean, fast Next.js interfaces.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/piyushthakur01">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:thakurpiyush3112005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+- 💼 Web Designer Intern at **Aignosis** (Sep 2026 – present)
+- 🛠️ Python · scikit-learn · pandas · FastAPI/Flask · Next.js · TypeScript · Flutter · Supabase/PostgreSQL
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=github,linkedin,gmail" alt="Social Icons" />
-  </a>
-</p>
+### Featured projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [**Nihon Urbanization**](https://github.com/Piyush-Fr/urbanization-prefecture) · [demo](https://nihonurbanization.vercel.app) | Explains population change across Japan's 47 prefectures with Ridge regression and spatial analysis (LOOCV R² 0.91). Published as a [paper](https://www.ijprems.com/research-paper/explaining-prefecturelevel-population-change-using-ridge-regression-spatial-diagnostics). | scikit-learn, PySAL, FastAPI, Next.js, Leaflet |
+| [**MONOVALUATION**](https://github.com/Piyush-Fr/Car-value-ML-Project) · [demo](https://monovaluation.vercel.app) | Used-car price prediction on ~99k listings (Random Forest, R² 0.94, MAE £1.4k). | scikit-learn, Flask, Next.js |
+| [**GrindFlow**](https://github.com/Piyush-Fr/GrindFlow-App) · [site](https://grindflowapp.vercel.app) | AI study app: PDF summaries and auto-generated quizzes. | Flutter, Supabase, Gemini API |
+| [**Portfolio**](https://github.com/Piyush-Fr/portfolio) · [site](https://piyushthakur-three.vercel.app) | My personal site. | Next.js, GSAP |
 
-## Tech Stack
-<div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGZydGgybm9jcm5rdDg1azd4ZGJ4YXdyNGN4Ynh6Zjhyb3dsNWQzayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/x0EASzgqjpvVrYjzvk/giphy.gif" width="20%" alt="Tech Stack GIF"/>
-</div>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,python,dart,flutter,firebase,figma,nodejs,git,kotlin" alt="Skill Icons" />
-  </a>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS"/>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP"/>
-</p>
-
----
-
-## GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Piyush-Fr&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats"/><br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=Piyush-Fr&theme=dark&hide_border=false" alt="GitHub Streak"/><br/><br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Piyush-Fr&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages"/>
-</div>
-
----
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piyush-Fr/Piyush-Fr/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Piyush-Fr/Piyush-Fr/output/github-snake.svg">
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Piyush-Fr/Piyush-Fr/output/github-snake.svg">
-  </picture>
-</div>
-
-<div align="center">
-  <img src="cat.gif" width="40%" alt="Cat GIF"/>
-</div>
-
----
-
-<h1 align="center">Let's Contribute! 😼</h1>
-<div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanliem11MmJmdWFuc3c4MnpoOWc3OXpkamZ6Z2xlNDMxcXQxZjE4bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/d1E2VyhFsxawRbeo/giphy.gif" alt="Let's Contribute GIF"/>
-</div>
+### Contact
+[LinkedIn](https://www.linkedin.com/in/piyushthakur01) · [Email](mailto:thakurpiyush3112005@gmail.com)
