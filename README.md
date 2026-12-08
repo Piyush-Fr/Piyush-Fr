@@ -4,12 +4,26 @@
 
 <div align="center">
 
-## Hi, I'm Piyush 👋
+<a href="https://github.com/Piyush-Fr">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Piyush;AI+%26+Data+Science+%40+GGSIPU;Building+ML-powered+web+apps;Python+%C3%97+Next.js+%C3%97+Flutter" alt="Typing intro"/>
+</a>
 
-Final-year **B.Tech in Artificial Intelligence & Data Science** student (GGSIPU, Delhi).<br/>
-I build **full-stack web apps with machine-learning features** — Python models behind clean, fast Next.js interfaces.
+<p>
+  <img src="https://img.shields.io/badge/B.Tech-AI%20%26%20Data%20Science-36BCF7?style=for-the-badge&logo=bookstack&logoColor=white" alt="B.Tech AI&DS"/>
+  <img src="https://img.shields.io/badge/Intern-Aignosis-8A2BE2?style=for-the-badge&logo=briefcase&logoColor=white" alt="Intern at Aignosis"/>
+  <img src="https://img.shields.io/badge/Based%20in-Delhi%2C%20India-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Delhi, India"/>
+</p>
 
-💼 Web Designer Intern at **Aignosis** (Sep 2026 – present)
+<table>
+  <tr>
+    <td align="center" width="600">
+      🎓 Final-year <b>B.Tech in Artificial Intelligence &amp; Data Science</b> · GGSIPU, Delhi<br/><br/>
+      ⚡ I build <b>full-stack web apps with machine-learning features</b><br/>
+      <i>Python models behind clean, fast Next.js interfaces</i><br/><br/>
+      💼 Web Designer Intern at <b>Aignosis</b> · Sep 2026 – present
+    </td>
+  </tr>
+</table>
 
 </div>
 
